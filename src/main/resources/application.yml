@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: narrativeforge
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      probes:
+        enabled: true
+      show-details: never
+
+info:
+  app:
+    name: NarrativeForge
+    description: Event-driven multi-agent AI storytelling platform
